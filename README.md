@@ -5,12 +5,12 @@ This project focuses on analyzing **T20 International (T20I) batting statistics*
 ---
 
 ## 📁 Project Structure
-
+```
 ┣ 📓 Web_Scrapping_Process.ipynb  
 ┣ 📓 Data_Cleaning_&_Visualization.ipynb  
 ┣ 📊 ESPN_Cricinfo_Analysis.pptx  
 ┣ 📄 README.md  
-
+```
 ---
 
 ## 🎯 Project Objectives
